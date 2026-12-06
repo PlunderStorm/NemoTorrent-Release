@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://plunderstorm.github.io/NemoTorrent-Release/sitemap.xml
+Sitemap: https://nemotorrent.com/sitemap.xml
