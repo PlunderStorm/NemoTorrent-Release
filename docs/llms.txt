@@ -1,0 +1,26 @@
+# NemoTorrent
+
+> NemoTorrent is a free Windows torrent client that always downloads through a WireGuard VPN tunnel. If the tunnel drops, a kill-switch stops all traffic so your real IP is never exposed.
+
+## Key facts
+- Platform: Windows 10/11 (x64)
+- Price: free for personal use
+- Built with: Rust, Tauri 2, React/TypeScript, WireGuard, Windows Filtering Platform, aria2
+- Website: https://plunderstorm.github.io/NemoTorrent-Release/
+- Download (latest installer): https://github.com/PlunderStorm/NemoTorrent-Release/releases/latest
+
+## Features
+- Every download is bound to the VPN tunnel: no traffic outside WireGuard
+- Kill-switch built on Windows Filtering Platform
+- Import WireGuard profiles from .conf files (works with any provider that offers WireGuard)
+- Opens magnet links as the default Windows app
+- Optional Real-Debrid support, including multi-file torrents grouped as folders
+- Automatic updates, downloaded only through the tunnel
+- Dark interface, resizable and hideable columns, speed graph, log
+
+## FAQ
+- Is it free? Yes, for personal use.
+- Do I need a VPN? Yes, a WireGuard configuration from your VPN provider.
+- What happens if the VPN disconnects? The kill-switch blocks traffic until the tunnel is back.
+
+© 2026 PluNdeR
